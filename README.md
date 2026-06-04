@@ -83,7 +83,7 @@ Student-Management-System/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/student-management-system.git
+git clone https://github.com/AllemSamyel-03/Student-Management-System-Py.git
 ```
 
 ### 2. Navigate to Project Folder
